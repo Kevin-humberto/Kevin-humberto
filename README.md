@@ -67,21 +67,22 @@ Systems Analysis student and **Software Developer** with a focus on **Backend Ar
 
 - ☸️ **LFS158: Introduction to Kubernetes** – *The Linux Foundation* | [Verify Badge](https://www.credly.com/badges/bbfde390-f148-4e17-95cd-39798f0b97b9/public_url)
 - ☁️ **AWS Academy Graduate - Cloud Foundations** – *AWS Academy* | [Verify Badge](https://www.credly.com/badges/d05baa3b-ae06-49b0-b58d-60d249373b65/public_url)
-- 💡 **Enterprise Design Thinking Practitioner** – *IBM* | [Verify Badge]([https://www.credly.com/badges/9a583bd7-07b5-4728-b669-2aaa585ae41d/public_url](https://www.credly.com/badges/9a583bd7-07b5-4728-b669-2aaa585ae41d/public_url)
+- 💡 **Enterprise Design Thinking Practitioner** – *IBM* | [Verify Badge](https://www.credly.com/badges/9a583bd7-07b5-4728-b669-2aaa585ae41d/public_url)
 - 🐳 **Introduction to Docker** – *DataCamp*
+- 📦 **Container and virtualization concepts** – *DataCamp*
 - 🗄️ **Introduction to Oracle SQL** – *DataCamp*
 
 ---
 ### 🌐 Languages
 
 - **Spanish:** Native.
-- **English:** Intermediate (B1/B2 – Reading and drafting of technical documentation.).
+- **English:** Intermediate (B1/B2 – Reading and drafting of technical documentation).
 
 ---
 
 ### 📫 Connect with Me
 
-- **Email:** [huamanvilcapumahumberto@gmail.com](mailto:huamanvilcapumahumberto@gmail.com)
-- **LinkedIn:** [Humberto Huaman](www.linkedin.com/in/humberto-huaman-vilcapuma)
+- **Email:** [huamanvilcapumahumberto@gmail.com]
+- **LinkedIn:** [Kevin Humberto Huaman Vilcapuma]
 - **GitHub:** [@Kevin-humberto]
 
