@@ -76,7 +76,7 @@ Systems Analysis student and **Software Developer** with a focus on **Backend Ar
 ### 🌐 Languages
 
 - **Spanish:** Native.
-- **English:** Intermediate (B1/B2 – Reading and drafting of technical documentation).
+- **English:** Intermediate (Reading and drafting of technical documentation).
 
 ---
 
